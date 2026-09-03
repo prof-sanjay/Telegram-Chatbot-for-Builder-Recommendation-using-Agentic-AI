@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Navy background -->
+  <rect width="32" height="32" rx="8" fill="#0f172a"/>
+  <!-- Gold house silhouette -->
+  <path d="M16 6L5 15h3v11h7v-7h2v7h7V15h3L16 6z" fill="#f59e0b"/>
+</svg>
